@@ -1,6 +1,6 @@
 Welcome to the LenaLassinantti wiki!
 
-| **Old **                                       | **New **                       | **Notes **                       | **File**        |
+| *Old *                                       | **New **                       | **Notes **                       | **File**        |
 |------------------------------------------------|--------------------------------|----------------------------------|-----------------|
 | dataset.model.input.get_r_rfree_sigma().r_free | dataset.model.info.r_free      |                                  | mulch/dataset   |
 | mtz_object                                     | mtz                            |                                  |                 |
