@@ -18,4 +18,6 @@ Welcome to the LenaLassinantti wiki!
 | i_reference                                    | reference_key                  |                                  | mulch reference |
 | label                                          | set_label                      |                                  |                 |
 | logger.debug                                   | logger.logger.debug            | Old: getLogger, new:Scriptlogger | base/prune      |
-| atom1                                          | atom1_dict                     |
+| atom1                                          | atom1_dict                     |                                  |                 |
+| **Old**                                        | **New**                        | **Notes**                        | **File**        |
+|------------------------------------------------|--------------------------------|----------------------------------|-----------------| 
